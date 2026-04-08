@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \"from slurm_tutor.app import App; from slurm_tutor.data.lessons import MODULES; from slurm_tutor.data.quizzes import QUIZZES; print\\(f'Modules: {len\\(MODULES\\)}'\\); print\\(f'Lessons: {sum\\(len\\(m.lessons\\) for m in MODULES\\)}'\\); print\\(f'Quizzes: {len\\(QUIZZES\\)}'\\); print\\('Import OK'\\)\")",
+      "Bash(python -m py_compile main.py slurm_tutor/app.py slurm_tutor/data/lessons.py slurm_tutor/data/quizzes.py slurm_tutor/data/reference.py slurm_tutor/ui/console.py slurm_tutor/ui/menus.py slurm_tutor/ui/panels.py slurm_tutor/modules/lesson_runner.py slurm_tutor/modules/quiz_runner.py slurm_tutor/modules/script_generator.py slurm_tutor/modules/reference_viewer.py)"
+    ]
+  }
+}
